@@ -1,0 +1,9 @@
+description: "Flow for Swift: volume flow, in cubic metres per second, as a kind of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
