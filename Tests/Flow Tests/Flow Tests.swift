@@ -13,13 +13,13 @@ extension `Flow Tests` {
 
     @Suite struct `A volume flow is a volume over a duration` {
         @Test func `Its dimension balances`() {
-            #expect(Flow.Volume.dimension == Volume<Space.Physical>.dimension / Time.Duration.dimension)
+            #expect(Flow.Volume.dimension == Space::Space.Volume<Space.Physical>.dimension / Time.Duration.dimension)
         }
 
         @Test func `A volume over a duration, and back`() {
-            let flow = Volume<Space.Physical>.amount(6.0) / Time.Duration.seconds(2.0)
+            let flow = Space::Space.Volume<Space.Physical>.amount(6.0) / Time.Duration.seconds(2.0)
             #expect(flow == Flow.Volume.amount(3.0))
-            #expect(flow * Time.Duration.seconds(2.0) == Volume<Space.Physical>.amount(6.0))
+            #expect(flow * Time.Duration.seconds(2.0) == Space::Space.Volume<Space.Physical>.amount(6.0))
         }
     }
 }
