@@ -1,9 +1,32 @@
 # flow
 
-Use this package when a value is one of the kinds of flow. `Flow` is a namespace; each kind nested in it is a kind of quantity of quantity, and an amount of it is a `Tagged<Flow.Kind, Scalar>`.
+Use this package when a value is one of the kinds of flow.
 
-## Laws
+Class: atom.
 
-- `Flow.Volume` is volume flow: how much volume passes per time, stored in cubic metres per second, of dimension length: 3, time: -1; make an amount with `Flow.Volume.amount(_:)`.
-- Amounts of one kind add, scale and compare as quantity gives every kind; they never mix with another kind, even one of the same dimension.
-- A volume over a duration is a volume flow, and a volume flow times a duration is a volume.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/flow", branch: "main")`
+- `.product(name: "Flow", package: "flow")`
+
+## Products
+
+- `Flow` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Flow
+
+- `Flow` (enum)
+- `Flow.Volume` (enum)
+- `Flow.Volume.Value` (typealias)
