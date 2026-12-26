@@ -1,1 +1,1 @@
-@frozen public enum Flow {}
+public enum Flow {}

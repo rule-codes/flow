@@ -1,5 +1,5 @@
 extension Flow {
-    @frozen public enum Volume {}
+    public enum Volume {}
 }
 
 extension Flow.Volume: Quantity.Kind {
