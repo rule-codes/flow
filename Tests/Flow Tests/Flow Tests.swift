@@ -12,8 +12,8 @@ extension `Flow Tests` {
     }
 
     @Suite struct `A volume flow is a volume over a duration` {
-        @Test func `Its dimension balances`() {
-            #expect(Flow.Volume.dimension == Space::Space.Volume<Space.Physical>.dimension / Time.Duration.dimension)
+        @Test func `Its dimension balances`() throws {
+            #expect(try Flow.Volume.dimension == Space::Space.Volume<Space.Physical>.dimension / Time.Duration.dimension)
         }
 
         @Test func `A volume over a duration, and back`() {
